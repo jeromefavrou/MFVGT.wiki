@@ -9,12 +9,12 @@ Le champ d'entré , donne quelque possibilité et restriction
 
 Exemple d'entré possible :
 
-1. MACHINE1
-2. MACHINE1;MACHINE100;MACHINE10
-3. MACHINE*
-4. MACHINE*;!MACHINE10
-5. MACHINE*;!MACHINE1*
-6. *
+1. "MACHINE1"
+2. "MACHINE1;MACHINE100;MACHINE10"
+3. "MACHINE*"
+4. "MACHINE*;!MACHINE10"
+5. "MACHINE*;!MACHINE1*"
+6. "*"
 
 l’appui sur entrée validera la recherche et créera des groupe pour chaque fichier paramétré dans le fichier de paramètre , l'appui sur une autocompletion complétera automatiquement le champs
 
